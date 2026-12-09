@@ -1,5 +1,3 @@
-
-
 \# Project Instructions
 
 
@@ -35,4 +33,10 @@
 \- Summarize what you implemented.
 
 
+
+\## Project Purpose
+
+\- This project is for practicing AI agent instructions.
+
+\- The goal is to understand how AI agents use project context.
 
