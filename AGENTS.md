@@ -1,0 +1,38 @@
+
+
+\# Project Instructions
+
+
+
+\## General Rules
+
+\- Keep the code simple and readable.
+
+\- Use meaningful variable and function names.
+
+\- Explain your changes before making them.
+
+\- Do not modify files unless necessary.
+
+
+
+\## Coding Rules
+
+\- Use Python for this project.
+
+\- Avoid unnecessary complexity.
+
+\- Keep each function focused on one task.
+
+
+
+\## Before Finishing
+
+\- Check your code for errors.
+
+\- Explain what files you changed.
+
+\- Summarize what you implemented.
+
+
+
