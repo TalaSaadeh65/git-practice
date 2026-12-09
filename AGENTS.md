@@ -40,3 +40,13 @@
 
 \- The goal is to understand how AI agents use project context.
 
+
+
+\## Handling Changes
+
+\- Read the existing code before modifying it.
+
+\- Make only the changes needed to complete the task.
+
+\- Do not delete existing functionality without permission.
+
