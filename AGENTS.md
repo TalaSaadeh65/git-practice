@@ -50,3 +50,13 @@
 
 \- Do not delete existing functionality without permission.
 
+
+
+\## Testing
+
+\- Run the relevant tests after making code changes.
+
+\- Check for errors before considering a task complete.
+
+\- Report any tests that could not be completed.
+
